@@ -1,0 +1,1 @@
+[Coisas](https://coisas.alhur.es/) is a "headless CMS" web app. It allows you to manage files in a GitHub repo. When editing a Markdown file, it provides a WYSIWYG editor and support for front-matter fields.
