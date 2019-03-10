@@ -1,0 +1,6 @@
+- [[ GitHub Pages|GitHub-Pages-hosting ]]
+- [[ Netlify|Netlify-hosting ]]
+- [[ AWS|AWS-Amplify-Console-hosting ]]
+- [[ CloudCannon|CloudCannon-hosting ]]
+- [[ SiteLeaf|SiteLeaf-hosting ]]
+- [[ RazorSite|RazorSite-hosting ]]
