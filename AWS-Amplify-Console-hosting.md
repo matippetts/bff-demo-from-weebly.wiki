@@ -2,7 +2,7 @@
 
 [Pricing](https://aws.amazon.com/amplify/console/pricing/)
 
-After the first year, the metered rate applies to all resource usage. During the first year, there is a free tier. You are only charged the metered rate for overages. This only represents a savings of up to $150 for the year, which is a good indication of how inexpensive AWS services are.
+After the first year, the metered rate applies to all resource usage. During the first year, there is a free tier. You are only charged the metered rate for overages. This only represents a savings of up to $150 for the year, which is a good indication of how inexpensive AWS services are. This is why they are our new robot overlords.
 
 - build
   - 1000 min/mo free ($10/mo value)
